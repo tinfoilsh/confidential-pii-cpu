@@ -17,7 +17,7 @@ models:
 containers:
   - name: "privacy-filter"
     models: ["privacy-filter"]
-    image: "ghcr.io/tinfoilsh/confidential-pii-cpu@sha256:68b9ae91855d8020b83eb7362bd1632b5c053bc88611d55c4fcd745ca172c5f9"
+    image: "ghcr.io/tinfoilsh/confidential-pii-cpu@sha256:e419a1146f31fef81f8082b8ecbf58d0b7487fb3718e0aab1c95074eeeaea82e" # v0.4.1
     restart: always
     networks: [billing]
     env:
